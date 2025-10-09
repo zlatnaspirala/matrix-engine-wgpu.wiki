@@ -2,6 +2,13 @@
 
 
  - [How to prepare export in blender for glb](How-to-export-glb-from-blender)
+ - [⚔️ NavMesh or 2D Grid ‐ Which One Should You Use?](⚔️-NavMesh-or-2D-Grid-‐-Which-One-Should-You-Use?)
+
+
+
+
+
+Author : Nikola Lukic vs ChatGPT
 
 
 
