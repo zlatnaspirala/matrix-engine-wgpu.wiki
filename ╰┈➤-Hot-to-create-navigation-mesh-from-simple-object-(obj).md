@@ -2,6 +2,15 @@ Find whole code at RPG examples folder. I use blender but any 3d modeling progra
 I took floor(ground) mesh and I duplicated into blender scene and sub divine it 3x maybe 4x. 
 Simple export as obj. 
 
+
+Simple rule : Empty space is not allowed walking space, where mesh plane exist that allowed paths...
+
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b0d4a0d0-a84b-460a-9bb0-daec859b3bfd" />
+
+
+
+
 I use tool script 
 <pre>
 node gen-nav-mesh.js some.obj
