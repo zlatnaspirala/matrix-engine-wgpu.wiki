@@ -4,6 +4,7 @@
  - [How to prepare export in blender for glb](How-to-export-glb-from-blender)
  - [⚔️ NavMesh or 2D Grid ‐ Which One Should You Use?](⚔️-NavMesh-or-2D-Grid-‐-Which-One-Should-You-Use?)
  - [╰┈➤ Hot to create navigation mesh from simple object (obj)](╰┈➤-Hot-to-create-navigation-mesh-from-simple-object-(obj))
+ - [🧭 Core Hero Types (Archetypes)](🧭-Core-Hero-Types-(Archetypes))
 
 
 
