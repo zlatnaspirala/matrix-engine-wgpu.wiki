@@ -8,6 +8,8 @@ How to make RPG game in own engine ‐ Matrix‐Engine‐WGPU
  - [⚔️ NavMesh or 2D Grid ‐ Which One Should You Use?](⚔️-NavMesh-or-2D-Grid-‐-Which-One-Should-You-Use?)
  - [╰┈➤ Hot to create navigation mesh from simple object (obj)](╰┈➤-Hot-to-create-navigation-mesh-from-simple-object-(obj))
  - [🧭 Core Hero Types (Archetypes)](🧭-Core-Hero-Types-(Archetypes))
+ - [🧱 Implementation Plan — Collision Layer on Top of NavMesh](🧱-Implementation-Plan-—-Collision-Layer-on-Top-of-NavMesh)
+
 
 
 
