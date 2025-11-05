@@ -15,7 +15,7 @@ How to make RPG game in own engine ‐ Matrix‐Engine‐WGPU
 
 
 
-Author : Nikola Lukic vs ChatGPT
+Author of text : Nikola Lukic with ChatGPT
 
 
 
