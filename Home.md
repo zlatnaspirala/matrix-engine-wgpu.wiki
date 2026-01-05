@@ -11,7 +11,15 @@ How to make RPG game in own engine ‐ Matrix‐Engine‐WGPU
  - [🧱 Implementation Plan — Collision Layer on Top of NavMesh](🧱-Implementation-Plan-—-Collision-Layer-on-Top-of-NavMesh)
  - [Networking](Networking)
 
- Goto [Visual Scripting API](Visual-Scripting-API)
+
+Go to [Visual Scripting API](Visual-Scripting-API)
+
+
+Go to [First Visual Scripting Project](Tutorial-for-slot-mashine-with-compact/single-wheel-x3)
+
+
+
+
 
 
 
