@@ -15,7 +15,7 @@ How to make RPG game in own engine ‐ Matrix‐Engine‐WGPU
 Go to [Visual Scripting API](Visual-Scripting-API)
 
 
-Go to [First Visual Scripting Project](Tutorial-for-slot-mashine-with-compact/single-wheel-x3)
+Go to [First Visual Scripting Project](Tutorial for slot mashine with compact/single wheel x3)
 
 
 
