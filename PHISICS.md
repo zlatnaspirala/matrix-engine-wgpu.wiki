@@ -18,30 +18,29 @@ physicsPlayground.canvas.addEventListener("ray.hit.event", (e) => {
 
 🔥 1. Impulses vs Velocities (big difference)
 
-You’re currently doing:
-
+```js
 body.setAngularVelocity(new Ammo.btVector3(0, 9, 9))
-
+```
 
 That teleports rotational state every frame you call it.
 
 More physical and fun is impulses.
 
 Linear impulse (shoot / punch / explosion)
+```js
 const impulse = new Ammo.btVector3(0, 5, -10);
 body.applyCentralImpulse(impulse);
+```
 
 Angular impulse (spin kick)
+```js
 const torque = new Ammo.btVector3(0, 10, 0);
 body.applyTorqueImpulse(torque);
-
+```
 
 💡 Use:
-
 velocity → “control”
-
 impulse → “interaction”
-
 For ray hits → always impulse.
 
 🎯 2. Ray → impulse direction (real FPS feel)
@@ -51,6 +50,7 @@ Instead, use ray direction from your hit event.
 
 Assuming your event has:
 
+```js
 e.detail.rayDirection // vec3
 
 const dir = e.detail.rayDirection;
@@ -63,7 +63,7 @@ const impulse = new Ammo.btVector3(
 );
 
 body.applyCentralImpulse(impulse);
-
+```
 
 🔥 This instantly feels “AAA-level”.
 
@@ -73,8 +73,9 @@ Ammo bodies go to sleep.
 Ray hits often do nothing unless you wake them.
 
 Always wake before interaction
+```
 body.activate(true);
-
+```
 
 Put this before impulses.
 
@@ -83,18 +84,19 @@ Put this before impulses.
 You can do engine-level materials without coupling.
 
 Example presets
+```js
 PhysicsMaterials = {
   metal: { friction: 0.4, restitution: 0.1 },
   rubber: { friction: 1.0, restitution: 0.9 },
   ice: { friction: 0.01, restitution: 0.0 }
 };
-
+```
 
 Apply once:
-
+```js
 body.setFriction(mat.friction);
 body.setRestitution(mat.restitution);
-
+```
 
 💡 Later your node system can just say:
 
@@ -105,6 +107,7 @@ body.setRestitution(mat.restitution);
 No rendering changes needed.
 
 Hinge (door, wheel)
+```js
 const hinge = new Ammo.btHingeConstraint(
   bodyA,
   bodyB,
@@ -115,7 +118,7 @@ const hinge = new Ammo.btHingeConstraint(
   true
 );
 world.addConstraint(hinge, true);
-
+```
 
 Use cases:
 
@@ -126,15 +129,18 @@ rotating traps
 flippers (Pinball 👀)
 
 Slider (elevator, drawer)
+```
 const slider = new Ammo.btSliderConstraint(bodyA, bodyB, frameA, frameB, true);
 slider.setLowerLinLimit(0);
 slider.setUpperLinLimit(5);
 world.addConstraint(slider);
+```
 
 💥 6. Area forces (explosions, gravity fields)
 
 Pure engine feature, zero scene pollution.
 
+```js
 explode(position, radius, strength) {
   for (const body of this.bodies) {
     const p = body.getWorldTransform().getOrigin();
@@ -152,7 +158,7 @@ explode(position, radius, strength) {
     );
   }
 }
-
+```
 
 💣 You now have explosions.
 
@@ -162,6 +168,8 @@ Ammo has contact manifolds.
 
 Engine-level:
 
+
+```js
 const dispatcher = world.getDispatcher();
 const numManifolds = dispatcher.getNumManifolds();
 
@@ -177,26 +185,26 @@ for (let i = 0; i < numManifolds; i++) {
     });
   }
 }
-
+```
 
 🔥 This maps perfectly to your node graph later.
 
 🧱 8. Kinematic bodies (player, moving platforms)
 
 Instead of forces:
-
+```js
 body.setCollisionFlags(
   body.getCollisionFlags() | 2 // CF_KINEMATIC_OBJECT
 );
 body.setActivationState(4); // DISABLE_DEACTIVATION
-
+```
 
 Then move via transform:
-
+```js
 body.getWorldTransform().setOrigin(
   new Ammo.btVector3(x, y, z)
 );
-
+```
 
 💡 Ideal for:
 
@@ -205,3 +213,14 @@ camera body
 animated platforms
 
 scripted motion
+
+
+<pre>
+Constraint              | What it does      | Typical use
+  --                    |      --           |      --
+btPoint2PointConstraint | Ball joint        | Rope, pendulum
+btHingeConstraint       | One-axis rotation | Door, wheel
+btSliderConstraint      | Linear movement   | Elevator, drawer
+btGeneric6DofConstraint | Full control      | Robots, ragdolls
+btConeTwistConstraint   | Human joints      | Arms, neck
+</pre>
