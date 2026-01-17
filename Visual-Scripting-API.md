@@ -1,5 +1,33 @@
+# FluxCodexVertex Editor API Docs
+
+## Creating project
+
+1) Clone engine from `https://github.com/zlatnaspirala/matrix-engine-wgpu` (Must be from source no support for npm i matrix-engine-wgpu).
+2) Run `npm i` intro root folder also in `src/tools/editor/backend/`
+3) Run `npm run editorx`
+4) Run local any web server (like xampp) Go to `https://localhost/PATH_TO_ENGINE./public/`
+   or if you wanna web server from engine with `npm run hosts` and navigate to `http://127.0.0.1:3000/matrix-engine.html`
+5) Editor is visible on startup if you hide editor after that Pressing F4 to make editor visible again.
 
 
+First look 
+
+
+
+
+## Oscillator
+
+<pre>
+Regime string        |     Behavior
+      --             |       --
+"pingpong" (default) | min → max → min
+"onlyFromMinToMax"   | min → max → jump to min
+"fromMaxToMin"       | max → min → jump to max
+"springCenter"       | damped spring toward center
+"oneShot"            | min → max → stop
+</pre>
+
+<img width="1072" height="623" alt="osc" src="https://github.com/user-attachments/assets/8ca95031-0edc-4ab8-a810-dc4b8bbf7080" />
 
 
 ## How to use node "getSubObject"
