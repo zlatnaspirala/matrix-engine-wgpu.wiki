@@ -9,10 +9,13 @@
    or if you wanna web server from engine with `npm run hosts` and navigate to `http://127.0.0.1:3000/matrix-engine.html`
 5) Editor is visible on startup if you hide editor after that Pressing F4 to make editor visible again.
 
+## Nodes list:
 
-First look 
+## onLoad
 
+- Multiply usage
 
+<img width="942" height="586" alt="onLoad" src="https://github.com/user-attachments/assets/6daf37a2-e747-406e-9fff-e5ebee7f4ca8" />
 
 
 ## Oscillator
