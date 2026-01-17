@@ -22,6 +22,10 @@
 
 <img width="961" height="448" alt="onDraw" src="https://github.com/user-attachments/assets/9d36849d-7da8-4a62-8fe0-02387bcf5408" />
 
+## onKey
+ - Keyboard event hook
+
+<img width="891" height="920" alt="onKey" src="https://github.com/user-attachments/assets/2a626264-3421-48f7-8894-331fb02d9481" />
 
 
 ## Oscillator
