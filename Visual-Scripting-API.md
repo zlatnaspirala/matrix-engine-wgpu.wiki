@@ -17,6 +17,12 @@
 
 <img width="942" height="586" alt="onLoad" src="https://github.com/user-attachments/assets/6daf37a2-e747-406e-9fff-e5ebee7f4ca8" />
 
+## onDraw
+- Called every frame if skip is 0.
+
+<img width="961" height="448" alt="onDraw" src="https://github.com/user-attachments/assets/9d36849d-7da8-4a62-8fe0-02387bcf5408" />
+
+
 
 ## Oscillator
 
