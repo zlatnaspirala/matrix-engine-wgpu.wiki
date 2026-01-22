@@ -1,5 +1,5 @@
 
-
+<pre>
 
 1️⃣ Animated UV Scrolling (Moving Texture)
 Time → Multiply (speed) → Add (to UV.x or UV.y) → TextureSampler
@@ -47,3 +47,5 @@ Time → Sin → OneMinus → Power → Multiply → EmissiveOutput
                          ↑        ↑
                     Float(3.0)  Color(red)
 Creates a pulsing glow that gets brighter/dimmer!
+
+</pre>
