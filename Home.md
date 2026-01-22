@@ -10,13 +10,16 @@ How to make RPG game in own engine ‐ Matrix‐Engine‐WGPU
  - [🧭 Core Hero Types (Archetypes)](🧭-Core-Hero-Types-(Archetypes))
  - [🧱 Implementation Plan — Collision Layer on Top of NavMesh](🧱-Implementation-Plan-—-Collision-Layer-on-Top-of-NavMesh)
  - [Networking](Networking)
+ - [Visual Scripting API](Visual-Scripting-API)
+ - [First Visual Scripting Project](First-Visual‐Scripting-project)
+ - [FluxCodexShader](FluxCodexShader-‐-Visual-scripting-for-fragment-shader)
 
 
-Go to [Visual Scripting API](Visual-Scripting-API)
 
 
-Go to [First Visual Scripting Project](First-Visual‐Scripting-project)
-
+WIP : 
+On top on visual scripting i will add tested ai tools options for :
+"Natural lang" -> "Visual node program"
 
 
 
