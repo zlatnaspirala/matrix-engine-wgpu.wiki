@@ -1,12 +1,12 @@
 
-## First LLM - openAPI 
+## First LLM - ollama platform
 
 
 Define flow of implemetation:
 
 <pre>
 ❌ Wrong way (don’t do this)
-Game Engine  ──► OpenAI API
+Game Engine  ──► ollama API
 
 
 This leaks keys, breaks security, and is unsafe.
@@ -18,7 +18,7 @@ Editor UI / Engine
 Your Backend (Node.js / Python)
         │
         ▼
-OpenAI API
+Ollama API
 </pre>
 
 
