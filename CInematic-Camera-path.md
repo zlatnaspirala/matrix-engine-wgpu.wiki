@@ -3,6 +3,9 @@ Minimum usage example:
 Everything else is just variations of the same three lines — new CameraPath, setPath, play.
 
 ```js
+
+const cam = app.getCamera();
+
 const introPath = new CameraPath([
   { position: [0,  5, 20], target: [0, 0, 0] },
   { position: [10, 8, 10], target: [0, 1, 0] },
