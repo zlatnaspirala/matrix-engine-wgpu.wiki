@@ -13,7 +13,7 @@ How to make RPG game in own engine ‐ Matrix‐Engine‐WGPU
  - [Visual Scripting API](Visual-Scripting-API)
  - [First Visual Scripting Project](First-Visual‐Scripting-project)
  - [FluxCodexShader](FluxCodexShader-‐-Visual-scripting-for-fragment-shader)
- - [Cinematic camera path]()
+ - [Cinematic camera path](Cinematic-camera)
 
  
 
