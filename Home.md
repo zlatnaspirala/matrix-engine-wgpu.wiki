@@ -14,6 +14,7 @@ How to make RPG game in own engine ‐ Matrix‐Engine‐WGPU
  - [First Visual Scripting Project](First-Visual‐Scripting-project)
  - [FluxCodexShader](FluxCodexShader-‐-Visual-scripting-for-fragment-shader)
  - [Cinematic camera path](Cinematic-camera)
+ - [Generate art effect from random click](Generate-art-from-random-test-subSystem-effects-for-mewgpu-engine-(FireEmmiter))
 
  
 
