@@ -12,3 +12,11 @@ Crazzy kaleidoscope emitter case data [use random input and choose best configur
 Crazzy kaleidoscope emitter case data [use random input and choose best configuration for your effect]: -10.6786505858512,2.7094934923422813,2.4680543690646317,12.6028062046787,11.297702951071157,6.30125363769637,-8.013179959567188,-3.369207515973073
 
 <img   alt="image" src="https://github.com/user-attachments/assets/b6ea4e0c-7985-4eb6-acc6-761bb97aa542" />
+
+
+
+Crazzy kaleidoscope emitter case data [use random input and choose best configuration for your effect]: -4.256663898513777,0.5277028352854977,6.689025711898812,8.420230604291831,1.2076291409960216,1.445473339443863,-2.6474886851594377,-8.251375920348952
+
+<img alt="image" src="https://github.com/user-attachments/assets/3af339e4-5489-45be-9462-4e4f3eb12538" />
+
+
