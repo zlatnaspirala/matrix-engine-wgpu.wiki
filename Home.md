@@ -15,6 +15,7 @@ How to make RPG game in own engine ‐ Matrix‐Engine‐WGPU
  - [FluxCodexShader](FluxCodexShader-‐-Visual-scripting-for-fragment-shader)
  - [Cinematic camera path](Cinematic-camera)
  - [Generate art effect from random click](Generate-art-from-random-test-subSystem-effects-for-mewgpu-engine-(FireEmmiter))
+-  [Flame emmiter params examples](Fancy fire parameters for flameEmmiter Effect)
 
  
 
