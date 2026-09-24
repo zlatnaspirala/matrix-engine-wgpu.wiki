@@ -17,6 +17,13 @@ Crazzy flame emitter case data [use random input and choose best configuration f
 
 
 
+Double cases:
+Crazzy flame emitter case data [use random input and choose best configuration for your effect]: -3.7965985324061764,2.944397235719198,0.9043178900900599,1.4549507185483428,3.419366805960266,2.4329662606755913,-3.936742672045021,-1.4318814164418794
+examples.js:17374 Crazzy flame emitter case data [use random input and choose best configuration for your effect]: -0.7215296355003175,3.331575004592735,1.7978493810885636,4.502732440347014,1.3171105529776042,3.468207491174431,-3.074756419943241,-4.834248274641826
+
+<img alt="image" src="https://github.com/user-attachments/assets/4e2f8192-b46f-439d-8f75-b4461af743d1" />
+
+
 
 More showcases on : 
 
